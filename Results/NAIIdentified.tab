@@ -1,0 +1,5 @@
+Genome	position	AA	WT	Oseltamivir	Zanamivir	Peramivir	Laninamivir	Source	Season	CollectionDate	clade
+EPI_ISL_20319636	275	Y	H	HRI (221–1637)	NI (1–6)	RI/HRI (50–751)	NI (1–2)	Clin/Ose; Clin/Sur; in vitro	2025/2026	2025-12-15	D.3.1.1
+EPI_ISL_20499295	275	Y	H	HRI (221–1637)	NI (1–6)	RI/HRI (50–751)	NI (1–2)	Clin/Ose; Clin/Sur; in vitro	2025/2026	2026-01-11	D.3.1.1
+EPI_ISL_20571736	275	Y	H	HRI (221–1637)	NI (1–6)	RI/HRI (50–751)	NI (1–2)	Clin/Ose; Clin/Sur; in vitro	2026/2027	2026-10-08	D.3.1.1
+EPI_ISL_20571744	152	K	R	RI (18–43)	NI/RI (4–12)	NI (4–7)	RI (16)	RG	2026/2027	2026-10-06	D.3.1.1

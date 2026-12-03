@@ -1,0 +1,28 @@
+﻿Comments,position,WT,AA,Amino acid substitution,Oseltamivir,Zanamivir,Peramivir,Laninamivir,Source
+,110,S,F,S110F,NI/RI (9.8–10.5),RI (17–18),?,?,Sur
+,117,I,R,I117R,NI (1),RI (10),?,?,Sur
+,119,E,A,E119A,NI/RI (8–17),RI (58–90),NI/RI (7–12),RI (82),RG
+,119,E,D,E119D,RI (25–94),HRI (583–2731),HRI (104–402),HRI (649–702),Clin/Zan; RG
+,119,E,G,E119G,NI (1–7),HRI (113–1306),RI/HRI (51–167),HRI (112–327),RG; Clin/Zan
+,119,E,V,E119V,RI (60),HRI (571),RI (25),?,RG
+Cell cultureselected ,136,Q,K,Q136K,NI (1),HRI (86–749),HRI (143),RI (42–45),Sur; RG; in vitro
+Cell cultureselected,136,Q,R,Q136R,NI (1),HRI (200),HRI (234),RI (33),Sur
+,152,R,K,R152K,RI (18–43),NI/RI (4–12),NI (4–7),RI (16),RG
+,199,D,E,D199E,RI (16–26),NI (7–8),NI (3),NI (3),Sur; RG
+,199,D,G,D199G,RI (17),NI (6),NI (2),NI (2),Sur; in vitro; RG
+,199,D,Y,D199Y,RI (37),RI (28),NI (4),NI (7),Clin/Sur
+,223,I,K,I223K,RI (12–39),NI (5–6),NI (1–4),NI (4),Clin/Sur; RG
+,223,I,L,I223L,RI (11),NI (2),NI (1),NI (1),Clin/Sur
+,223,I,M,I223M,RI (12),NI (2),NI (2),NI (1),Clin/Sur
+,223,I,R,I223R,RI (13–58),NI/RI (8–12),NI/RI (5–11),NI (2–5),Clin/No; Clin/Ose/Zan; RG; Clin/Sur
+,223,I,T,I223T,NI/RI (9–15),NI (3),NI (2),NI (2),Clin/Sur
+,223,I,V,I223V,NI (3–6),NI (1–2),NI (1–2),NI (1),RG; Clin/Sur
+,247,S,G,S247G,RI (15),NI (1),NI (1),NI (1),Clin/Sur
+,247,S,N,S247N,NI (4–8),NI (2–5),NI (1–3),NI (3),Clin/Sur
+,247,S,R,S247R,RI (36–37),RI (51–54),RI/HRI (94–115),RI/HRI (90–122),Clin/No
+,275,H,Y,H275Y ,HRI (221–1637),NI (1–6),RI/HRI (50–751),NI (1–2),Clin/Ose; Clin/Sur; in vitro
+,293,R,K,R293K ,RI (33),NI (4),NI (8),? ,RG
+,295,N,S,N295S,RI/HRI (64–208),NI (2–9),NI/RI (3–12),NI (3),RG
+,427,I,T,I427T,RI (37),RI (41),NI (6),RI (11),Sur
+,436,I,N,I436N,RI (31),RI (71),RI (20),RI (19),RG
+,458,P,T,P458T,HRI (280),HRI (808),HRI (148),HRI (211),RG
